@@ -2,6 +2,8 @@
 
 > **Before submitting:** this is a complete, technically checked draft. Read every sentence, rewrite it in your own words, insert your real details, and complete the AI-use log honestly (Rule 6). Do not submit text you cannot explain out loud. The declaration at the end must be signed by you, not by anyone else.
 
+> **Student's handwritten page:** one photographed handwritten page by Birashoboka Gift Temoin (31/12/2026) for the React / Next.js project is included verbatim as an image in **Appendix A** at the end of this report. Its wording has not been retyped or altered.
+
 ## 1. Title page
 
 | Field | Entry |
@@ -127,3 +129,11 @@ The project connected the React fundamentals in the syllabus — components, JSX
 18–23/12/2026 | OpenCode AI assistant | Asked AI to explain React/Next.js concepts, debug build and rendering errors, prepare the repository and README, and check the documentation | Learned the project rubric, App Router routing and the six-date GitHub rule | Verified the setup, ran the real browser flow, saved twelve real screenshots, checked the build and reviewed the documentation myself.
 
 > **Student declaration (to be ticked and signed by Birashoboka Gift Temoin only):** I confirm that I wrote the final submitted explanation in my own words, that the AI assistance above is recorded truthfully, and that I can explain and modify the application live. Signature: __________________ Date: __________
+
+## Appendix A — Student's handwritten React page (31/12/2026)
+
+The photograph below is my own handwritten work for the React / Next.js project, taken on 31/12/2026. It is embedded without editing so that the original handwriting, any corrections and my signature/date (where written) remain visible as Rule 6 evidence.
+
+**Figure A1.** Handwritten React page 1 of 1 — original photo `20261231_151704(1).jpg`, saved as `report/handwritten/handwritten_react_page_1.jpg`.
+
+![Handwritten React page 1](handwritten/handwritten_react_page_1.jpg)

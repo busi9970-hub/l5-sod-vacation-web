@@ -2,6 +2,8 @@
 
 **Study material.** Answer each question first without looking, compare with these model answers, then mark yourself green (confident), yellow (partly sure) or red (need to revise). Rewrite any answer you cannot explain in your own words before submitting.
 
+**Student's handwritten work (31/12/2026):** the photographed handwritten React page is included verbatim in `report/WEB_technical_report.md` → Appendix A (`report/handwritten/handwritten_react_page_1.jpg`).
+
 ## Theoretical questions
 
 **R1. What is a React component? [Basic]**

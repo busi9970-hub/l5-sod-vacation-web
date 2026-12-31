@@ -32,6 +32,7 @@ https://github.com/busi9970-hub/l5-sod-vacation-web
 - `screenshots/01_homepage.png` through `12_homepage_phone.png` — twelve real browser captures covering every required feature.
 - `screenshots/00_teacher_invitation.png` — collaborator invitation evidence.
 - `report/WEB_technical_report.md` — technical report with figure captions.
+- `report/handwritten/handwritten_react_page_1.jpg` — photographed handwritten React page from 31/12/2026, embedded in `report/WEB_technical_report.md` Appendix A without editing.
 
 **Evidence of the weekly pushes** (copy the real dates and messages from `git log --oneline`)
 
