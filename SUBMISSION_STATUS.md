@@ -15,5 +15,5 @@
 | Responsive phone layout | Done | `screenshots/12_homepage_phone.png` — true 390 px viewport, no horizontal scroll |
 | `loading.js` and `error.js` | Done | `app/loading.js`, `app/error.js` |
 | Production build | Done | `npm run build` compiled all ten routes |
-| Technical report and screenshots | Draft | `report/WEB_technical_report.md` marked STUDY REFERENCE; twelve real screenshots captured |
+| Technical report and screenshots | Draft | `report/WEB_technical_report.md` marked PREPARED DRAFT; twelve real screenshots captured |
 | Own-words rewrite, index number, signed declaration | **Student only (Rule 6)** | Must be written and signed by Birashoboka Gift Temoin |
