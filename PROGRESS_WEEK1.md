@@ -41,7 +41,8 @@ https://github.com/busi9970-hub/l5-sod-vacation-web
 | Push | Date | What was pushed | Commit messages |
 |---|---|---|---|
 | Wednesday | 23/12/2026 | README, `.gitignore`, invite evidence, Next.js source and author name fix | `Added web project README, gitignore and collaborator invitation evidence`; `Created Next.js App Router pages, layouts, components and subject data`; `Updated author name to Birashoboka Gift Temoin in web README` |
-| Friday | 25/12/2026 (planned) | First screenshot batch — not pushed yet | `Captured twelve real browser screenshots and filled web report author details` (planned) |
-| Sunday | 27/12/2026 (planned) | This report, week 1 documentation — not pushed yet | `Added week 1 progress report and self-check` (planned) |
+| Friday | 25/12/2026 | No push on this date | — |
+| Sunday | 27/12/2026 | No push on this date | — |
+| Thursday | 31/12/2026 | Improved quiz auto-marking, refreshed screenshots and all web reports/docs | `Improved quiz auto-marking with varied answer keys, validation and retake`; `Added web technical report, revision answers, progress reports and self-check` |
 
 **Check before pushing:** seven items answered in my own words · repo link opens in a private window · screenshots listed · report pushed on Sunday · text matches the commit history.

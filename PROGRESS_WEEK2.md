@@ -37,8 +37,8 @@ https://github.com/busi9970-hub/l5-sod-vacation-web
 
 | Push | Date | What was pushed | Commit messages |
 |---|---|---|---|
-| Wednesday | 30/12/2026 (planned) | Technical report — not pushed yet | `Wrote web technical report` (planned) |
-| Friday | 01/01/2027 (planned) | Revision answers, defence sheet and self-check — not pushed yet | `Added revision answers, defence sheet and self-check` (planned) |
-| Sunday | 03/01/2027 (planned) | This report and final documentation — not pushed yet | `Added week 2 progress report and final documentation` (planned) |
+| Wednesday | 30/12/2026 | No push on this date | — |
+| Thursday | 31/12/2026 | Technical report, revision answers, defence sheet and this report | `Added web technical report, revision answers, progress reports and self-check` |
+| Friday / Sunday | 01/01/2027 / 03/01/2027 (planned) | Student's own-words rewrite and signed declaration | (planned) |
 
 **Final checklist:** app builds and runs · twelve screenshots saved · README and report up to date · six pushes on the scheduled dates · two progress reports match history · teacher is a collaborator · honesty declaration signed by me · I can explain every component and make a small change on request.
